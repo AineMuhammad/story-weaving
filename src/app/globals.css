@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #f4f1ea;
+  --paper-dark: #e8e3d6;
+  --ink: #2b2620;
+  --ink-faded: #6b6355;
+  --accent: #8a5a3b;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-faded: var(--ink-faded);
+  --color-accent: var(--accent);
+  --font-typewriter: var(--font-typewriter);
+  --font-serif: var(--font-serif);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --paper: #1d1b17;
+    --paper-dark: #15130f;
+    --ink: #e8e3d6;
+    --ink-faded: #948c78;
+    --accent: #c98a5e;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.paper-bg {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(0, 0, 0, 0.02) 0%, transparent 50%),
+    radial-gradient(circle at 80% 60%, rgba(0, 0, 0, 0.02) 0%, transparent 50%),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.015), rgba(0, 0, 0, 0.015) 1px, transparent 1px, transparent 3px);
+  background-color: var(--paper);
+}
+
+.font-typewriter {
+  font-family: var(--font-typewriter), "Courier New", monospace;
+}
+
+.caret {
+  display: inline-block;
+  width: 0.5ch;
+  background: var(--ink);
+  animation: blink 1s steps(1) infinite;
+  margin-left: 1px;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sentence-enter {
+  animation: fade-in-up 0.3s ease-out;
 }
