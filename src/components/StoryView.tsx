@@ -140,7 +140,7 @@ export function StoryView({ initialStory, initialStoryId }: Props) {
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 py-10">
       <header className="text-center">
-        <h1 className="font-typewriter text-3xl tracking-tight text-ink">One Sentence</h1>
+        <h1 className="font-typewriter text-3xl tracking-tight text-ink">Story Weaving</h1>
         <p className="mt-1 text-sm text-ink-faded">
           Chapter {chapterNumber} &middot; {sentences.length}/{chapterLength} sentences
         </p>

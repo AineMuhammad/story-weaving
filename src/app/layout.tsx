@@ -14,7 +14,7 @@ const serif = Lora({
 });
 
 export const metadata: Metadata = {
-  title: "One Sentence",
+  title: "Story Weaving",
   description: "A single story, written one sentence at a time, by everyone who visits.",
 };
 

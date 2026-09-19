@@ -1,8 +1,10 @@
-# One Sentence
+# Story Weaving
 
 A single ongoing story that grows one sentence at a time, contributed by
 whoever's looking at the page. Live, public, and (within a chapter) forever —
 once a chapter hits 150 sentences it's archived and a new one begins.
+
+![Story Weaving screenshot](docs/screenshot.png)
 
 ## Stack
 
