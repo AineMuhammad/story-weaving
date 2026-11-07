@@ -249,3 +249,7 @@ Deployed on Vercel with the Neon Postgres integration connected through the
 Vercel Marketplace (`vercel integration add neon`), which provisions the
 database and injects `DATABASE_URL` and friends automatically — no manual
 connection-string wrangling.
+
+## License
+
+Commercial license — see [LICENSE.md](LICENSE.md). Not for redistribution or resale as source code.
